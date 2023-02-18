@@ -12,6 +12,7 @@ Carlos Peña
 1. Respetar el tiempo de los integrantes
 2. Usar el tiempo acordado para las tareas 
 3. Manejo de Carga: Tener una comunicación efectiva para evitar conflicto y manejar el estrés.
+4. Si algún integrante tiene inconvenientes, avisa con anticipación y se le ayuda pertinentemente
 
 ### _**Indices**_
 1. [Documentación de Arquitectura](https://github.com/Franisis/Arquitectura-de-Software/tree/main/Documentacion%20de%20Arquitectura)
